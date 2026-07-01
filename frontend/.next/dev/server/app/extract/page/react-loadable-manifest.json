@@ -1,0 +1,9 @@
+{
+  "[project]/node_modules/react-pdf/dist/index.js [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/node_modules/react-pdf/dist/index.js [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/node_modules_1dz6ihx._.js",
+      "static/chunks/node_modules_react-pdf_dist_index_0wnnaga.js"
+    ]
+  }
+}

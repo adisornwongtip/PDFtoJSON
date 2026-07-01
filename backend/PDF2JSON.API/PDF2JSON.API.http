@@ -1,0 +1,6 @@
+@PDF2JSON.API_HostAddress = http://localhost:5093
+
+GET {{PDF2JSON.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

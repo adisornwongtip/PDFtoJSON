@@ -1,0 +1,10 @@
+bin/
+obj/
+
+*.db
+*.sqlite
+*.sqlite3
+
+.vs/
+
+node_modules/
